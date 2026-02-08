@@ -1,0 +1,15 @@
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/bin/Debug/net9.0/BridgePattern
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/bin/Debug/net9.0/BridgePattern.deps.json
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/bin/Debug/net9.0/BridgePattern.runtimeconfig.json
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/bin/Debug/net9.0/BridgePattern.dll
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/bin/Debug/net9.0/BridgePattern.pdb
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/BridgePattern.GeneratedMSBuildEditorConfig.editorconfig
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/BridgePattern.AssemblyInfoInputs.cache
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/BridgePattern.AssemblyInfo.cs
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/BridgePattern.csproj.CoreCompileInputs.cache
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/BridgePattern.sourcelink.json
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/BridgePattern.dll
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/refint/BridgePattern.dll
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/BridgePattern.pdb
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/BridgePattern.genruntimeconfig.cache
+/home/runner/work/StructuralDesignPatterns/StructuralDesignPatterns/BridgePattern/BridgePattern/obj/Debug/net9.0/ref/BridgePattern.dll
