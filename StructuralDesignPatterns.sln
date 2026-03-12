@@ -1,0 +1,83 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AdapterPattern", "AdapterPattern", "{165A70C7-C7FD-842F-BCF6-125D09198E33}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BridgePattern", "BridgePattern", "{16936E9B-5115-0021-D223-F0D928F324AB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CompositePattern", "CompositePattern", "{988F2B9D-C34B-0500-4B59-BC768C82D09B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DecoratorPattern", "DecoratorPattern", "{4770584A-F99A-D31B-DBD3-5E56236E5863}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FacadePattern", "FacadePattern", "{67ACDDC5-56E8-21D0-5421-0EE01713189D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FlyweightPattern", "FlyweightPattern", "{6FBE5C1A-68BA-E9DE-805F-D31FBAAF1002}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ProxyPattern", "ProxyPattern", "{9995AB89-8E7F-DE18-7E40-D6F4356F4FE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdapterPattern", "AdapterPattern\AdapterPattern\AdapterPattern.csproj", "{8302FBB8-E055-9354-5E28-97C7E9690514}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BridgePattern", "BridgePattern\BridgePattern\BridgePattern.csproj", "{09ED7FC9-E24B-F844-6228-86DCDC9709AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompositePattern", "CompositePattern\CompositePattern\CompositePattern.csproj", "{C102EBBB-7DB8-E6F6-DD22-C6E8BAC329EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DecoratorPattern", "DecoratorPattern\DecoratorPattern\DecoratorPattern.csproj", "{39841CDF-7FDD-E88C-2D36-BE43FA68858C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacadePattern", "FacadePattern\FacadePattern\FacadePattern.csproj", "{8B89EA0C-CAB6-334B-6B55-75595324711C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlyweightPattern", "FlyweightPattern\FlyweightPattern\FlyweightPattern.csproj", "{81853046-87CB-48DE-EA33-CDEE34CE8BBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProxyPattern", "ProxyPattern\ProxyPattern\ProxyPattern.csproj", "{C3004105-62C2-D742-6811-2F11FCFC80B6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8302FBB8-E055-9354-5E28-97C7E9690514}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8302FBB8-E055-9354-5E28-97C7E9690514}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8302FBB8-E055-9354-5E28-97C7E9690514}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8302FBB8-E055-9354-5E28-97C7E9690514}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09ED7FC9-E24B-F844-6228-86DCDC9709AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09ED7FC9-E24B-F844-6228-86DCDC9709AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09ED7FC9-E24B-F844-6228-86DCDC9709AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09ED7FC9-E24B-F844-6228-86DCDC9709AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C102EBBB-7DB8-E6F6-DD22-C6E8BAC329EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C102EBBB-7DB8-E6F6-DD22-C6E8BAC329EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C102EBBB-7DB8-E6F6-DD22-C6E8BAC329EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C102EBBB-7DB8-E6F6-DD22-C6E8BAC329EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39841CDF-7FDD-E88C-2D36-BE43FA68858C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39841CDF-7FDD-E88C-2D36-BE43FA68858C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39841CDF-7FDD-E88C-2D36-BE43FA68858C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39841CDF-7FDD-E88C-2D36-BE43FA68858C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B89EA0C-CAB6-334B-6B55-75595324711C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B89EA0C-CAB6-334B-6B55-75595324711C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B89EA0C-CAB6-334B-6B55-75595324711C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B89EA0C-CAB6-334B-6B55-75595324711C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81853046-87CB-48DE-EA33-CDEE34CE8BBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81853046-87CB-48DE-EA33-CDEE34CE8BBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81853046-87CB-48DE-EA33-CDEE34CE8BBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81853046-87CB-48DE-EA33-CDEE34CE8BBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3004105-62C2-D742-6811-2F11FCFC80B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3004105-62C2-D742-6811-2F11FCFC80B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3004105-62C2-D742-6811-2F11FCFC80B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3004105-62C2-D742-6811-2F11FCFC80B6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8302FBB8-E055-9354-5E28-97C7E9690514} = {165A70C7-C7FD-842F-BCF6-125D09198E33}
+		{09ED7FC9-E24B-F844-6228-86DCDC9709AE} = {16936E9B-5115-0021-D223-F0D928F324AB}
+		{C102EBBB-7DB8-E6F6-DD22-C6E8BAC329EB} = {988F2B9D-C34B-0500-4B59-BC768C82D09B}
+		{39841CDF-7FDD-E88C-2D36-BE43FA68858C} = {4770584A-F99A-D31B-DBD3-5E56236E5863}
+		{8B89EA0C-CAB6-334B-6B55-75595324711C} = {67ACDDC5-56E8-21D0-5421-0EE01713189D}
+		{81853046-87CB-48DE-EA33-CDEE34CE8BBD} = {6FBE5C1A-68BA-E9DE-805F-D31FBAAF1002}
+		{C3004105-62C2-D742-6811-2F11FCFC80B6} = {9995AB89-8E7F-DE18-7E40-D6F4356F4FE1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A620E7E8-8501-426C-8C95-81DD78695540}
+	EndGlobalSection
+EndGlobal

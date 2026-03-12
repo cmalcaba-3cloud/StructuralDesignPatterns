@@ -1,11 +1,11 @@
-using BridgePattern.Implementations;
+namespace NoBridgePattern.Devices;
 
-namespace BridgePattern.Devices;
-
-public class Television : IDevice
+public class Television
 {
     private bool _on;
     private int _volume = 50;
+    private int _channel = 1;
+    private int _hdmiInput = 0;
 
     public void TurnOn()
     {
@@ -28,4 +28,21 @@ public class Television : IDevice
     public int GetVolume() => _volume;
 
     public bool IsEnabled() => _on;
+
+    // TV-specific functionality
+    public void SetChannel(int channel)
+    {
+        _channel = Math.Clamp(channel, 1, 999);
+        Console.WriteLine($"TV channel changed to {_channel}");
+    }
+
+    public int GetChannel() => _channel;
+
+    public void SetHDMIInput(int input)
+    {
+        _hdmiInput = Math.Clamp(input, 1, 4);
+        Console.WriteLine($"TV switched to HDMI {_hdmiInput}");
+    }
+
+    public int GetHDMIInput() => _hdmiInput;
 }

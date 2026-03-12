@@ -1,4 +1,4 @@
-namespace AdapterPattern.Legacy;
+namespace AdapterPattern.Others;
 
 public class LegacyPaymentSystem
 {

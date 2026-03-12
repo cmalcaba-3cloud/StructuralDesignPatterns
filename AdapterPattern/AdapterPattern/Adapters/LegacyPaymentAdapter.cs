@@ -1,4 +1,4 @@
-using AdapterPattern.Legacy;
+using AdapterPattern.Others;
 using AdapterPattern.Modern;
 
 namespace AdapterPattern.Adapters;

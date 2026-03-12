@@ -1,37 +1,18 @@
-using CompositePattern.FileSystem;
-using Directory = CompositePattern.FileSystem.Directory;
-using File = CompositePattern.FileSystem.File;
+using CompositePattern.InvoiceSystem;
+using ItemGroup = CompositePattern.InvoiceSystem.ItemGroup;
+using InvoiceItem = CompositePattern.InvoiceSystem.InvoiceItem;
 
-Console.WriteLine("== Composite Pattern: File System ==\n");
+var laptop = new InvoiceItem("Laptop", 60000m);
+var mouse = new InvoiceItem("Mouse", 1500m);
 
-// Create root directory
-var root = new Directory("root");
+var wfhBundle = new ItemGroup("Work From Home Bundle");
+wfhBundle.Add(new InvoiceItem("Keyboard", 2000m));
+wfhBundle.Add(new InvoiceItem("Headset", 3000m));
 
-// Create subdirectories
-var documents = new Directory("documents");
-var pictures = new Directory("pictures");
-var music = new Directory("music");
+var invoice = new ItemGroup("Invoice #1001");
+invoice.Add(laptop);
+invoice.Add(mouse);
+invoice.Add(wfhBundle);
 
-// Create files
-var resume = new File("resume.pdf", 250);
-var photo1 = new File("vacation.jpg", 1200);
-var photo2 = new File("family.jpg", 980);
-var song = new File("favorite.mp3", 4500);
-
-// Build the tree
-documents.Add(resume);
-pictures.Add(photo1);
-pictures.Add(photo2);
-music.Add(song);
-
-root.Add(documents);
-root.Add(pictures);
-root.Add(music);
-root.Add(new File("readme.txt", 5));
-
-// Display the entire structure
-Console.WriteLine("File system structure:");
-root.Display();
-
-Console.WriteLine($"\n-- Total size of root: {root.GetSize()} KB --");
-Console.WriteLine($"-- Total size of pictures: {pictures.GetSize()} KB --");
+invoice.Print();
+Console.WriteLine($"Grand Total: {invoice.GetTotal():C}");
